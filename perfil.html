@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Perfil do Aluno - EcoColeta VV</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <h1>👨‍🎓 Perfil do Aluno</h1>
+
+    <p>Acompanhe sua participação no EcoColeta VV</p>
+
+    <nav>
+
+        <a href="index.html">Home</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="mapa.html">Mapa</a>
+        <a href="educacao.html">Educação</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="ranking.html">Ranking</a>
+        <a href="perfil.html">Perfil</a>
+
+    </nav>
+
+    <button class="btn-sair" onclick="sairSistema()">
+
+        🚪 Sair
+
+    </button>
+
+</header>
+
+<main>
+
+    <section class="perfil-container">
+
+        <div class="perfil-card">
+
+            <h2>👤 Dados do Aluno</h2>
+
+            <p>
+
+                <strong>Nome:</strong>
+
+                <span id="nomeAluno"></span>
+
+            </p>
+
+            <p>
+
+                <strong>Turma:</strong>
+
+                <span id="turmaAluno"></span>
+
+            </p>
+
+            <p>
+
+                <strong>E-mail:</strong>
+
+                <span id="emailAluno"></span>
+
+            </p>
+
+            <hr>
+
+            <h3>🏆 Pontuação</h3>
+
+            <h1 id="pontos">0</h1>
+
+            <p>pontos</p>
+
+        </div>
+
+        <div class="perfil-card">
+
+            <h2>♻️ Registrar Nova Coleta</h2>
+
+            <label>
+
+                Tipo de resíduo
+
+            </label>
+
+            <select id="residuo">
+
+                <option value="Papel">🟦 Papel</option>
+
+                <option value="Plástico">🟥 Plástico</option>
+
+                <option value="Vidro">🟩 Vidro</option>
+
+                <option value="Metal">🟨 Metal</option>
+
+                <option value="Orgânico">🟫 Orgânico</option>
+
+            </select>
+
+            <label>
+
+                Quantidade (kg)
+
+            </label>
+
+            <input
+                type="number"
+                id="quantidade"
+                min="1"
+                placeholder="Ex.: 5">
+
+            <button onclick="registrarColeta()">
+
+                Registrar Coleta
+
+            </button>
+
+        </div>
+
+    </section>
+
+    <section class="conquistas">
+
+        <div class="perfil-card">
+
+            <h2>📋 Histórico de Coletas</h2>
+
+            <ul id="historico">
+
+            </ul>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+
+    <p>
+
+        EcoColeta VV © 2026
+
+    </p>
+
+</footer>
+
+<script src="js/perfil.js"></script>
+
+</body>
+
+</html>

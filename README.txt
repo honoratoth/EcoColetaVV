@@ -1,0 +1,1 @@
+Projeto EcoColeta VV Profissional. Abra a pasta no VS Code e utilize a extensão Live Server.

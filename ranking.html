@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Ranking de Turmas</title>
+
+    <link rel="stylesheet"
+        href="css/style.css">
+
+</head>
+
+<body>
+    <button
+    class="btn-voltar"
+    onclick="history.back()">
+
+    ⬅ Voltar
+
+</button>
+
+    <header>
+
+        <h1>🏆 Ranking de Turmas</h1>
+
+        <p>
+            Acompanhe as turmas que mais contribuem para a reciclagem.
+        </p>
+
+        <nav>
+
+            <a href="index.html">Home</a>
+            <a href="sobre.html">Sobre</a>
+            <a href="mapa.html">Mapa</a>
+            <a href="educacao.html">Educação</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="ranking.html">Ranking</a>
+
+        </nav>
+
+    </header>
+
+    <section class="ranking-container">
+
+    <div class="campeao">
+
+        <h2>🥇 Turma Campeã</h2>
+
+        <p id="turmaCampea">
+
+            Carregando...
+
+        </p>
+
+        <span id="pontosCampeao">
+
+            0 pontos
+
+        </span>
+
+    </div>
+
+    <div id="listaRanking">
+
+    </div>
+
+</section>
+<script>
+
+const turma =
+    localStorage.getItem(
+        "turma"
+    ) || "Turma não cadastrada";
+
+const pontos =
+    localStorage.getItem(
+        "pontos"
+    ) || 0;
+
+document.getElementById(
+    "turmaCampea"
+).innerText =
+    turma;
+
+document.getElementById(
+    "pontosCampeao"
+).innerText =
+    pontos + " pontos";
+
+document.getElementById(
+    "primeiroLugar"
+).innerText =
+    "🥇 " + turma;
+
+document.getElementById(
+    "primeiroPontos"
+).innerText =
+    pontos + " pontos";
+
+</script>
+<script src="js/ranking.js"></script>
+</body>
+
+</html>

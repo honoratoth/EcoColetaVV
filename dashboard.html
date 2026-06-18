@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard Ambiental</title>
+
+    <link rel="stylesheet"
+        href="css/style.css">
+
+</head>
+
+<body>
+    <button
+    class="btn-voltar"
+    onclick="history.back()">
+
+    ⬅ Voltar
+
+</button>
+
+    <header>
+
+        <h1>📊 Dashboard Ambiental</h1>
+
+        <p>
+            Indicadores de Sustentabilidade
+        </p>
+
+        <nav>
+
+            <a href="index.html">Home</a>
+
+            <a href="sobre.html">Sobre</a>
+
+            <a href="mapa.html">Mapa</a>
+
+            <a href="educacao.html">Educação</a>
+
+            <a href="dashboard.html">Dashboard</a>
+
+            <a href="ranking.html">Ranking</a>
+
+        </nav>
+
+    </header>
+
+    <main>
+
+        <div class="dashboard-card">
+            <h2>♻️ Total Reciclado</h2>
+            <span class="numero" id="totalReciclado">0 kg</span>
+        </div>
+
+        <div class="dashboard-card">
+            <h2>🌎 CO₂ Evitado</h2>
+            <span class="numero" id="co2Evitado">0 kg</span>
+        </div>
+
+        <div class="dashboard-card">
+            <h2>🏆 Turma Destaque</h2>
+            <span class="numero" id="turmaDestaque">-</span>
+        </div>
+
+        <div class="dashboard-card">
+            <h2>📍 Ecopontos Ativos</h2>
+            <span class="numero">4</span>
+        </div>
+        <div class="dashboard-card">
+
+    <h2>👨‍🎓 Alunos Participantes</h2>
+
+    <span class="numero">
+        245
+    </span>
+
+</div>
+
+<div class="dashboard-card">
+
+    <h2>🏫 Turmas Envolvidas</h2>
+
+    <span class="numero">
+        12
+    </span>
+
+</div>
+
+<div class="dashboard-card">
+
+    <h2>♻️ Coletado no Mês</h2>
+
+    <span class="numero">
+        89 kg
+    </span>
+
+</div>
+
+<div class="dashboard-card">
+
+    <h2>🎯 Meta de Reciclagem</h2>
+
+    <span class="numero">
+        75%
+    </span>
+
+</div>
+
+    </main>
+
+    <section class="grafico">
+
+        <h2>📈 Resíduos Reciclados</h2>
+
+        <div class="barra papel">
+            Papel - 120 kg
+        </div>
+
+        <div class="barra plastico">
+            Plástico - 90 kg
+        </div>
+
+        <div class="barra vidro">
+            Vidro - 70 kg
+        </div>
+
+        <div class="barra metal">
+            Metal - 40 kg
+        </div>
+
+        <div class="barra organico">
+            Orgânico - 55 kg
+        </div>
+
+    </section>
+
+    <script>
+
+const historico =
+    JSON.parse(
+        localStorage.getItem(
+            "historico"
+        )
+    ) || [];
+
+const turma =
+    localStorage.getItem(
+        "turma"
+    ) || "Não cadastrada";
+
+let totalKg = 0;
+
+historico.forEach(item => {
+
+    totalKg += Number(
+        item.quantidade
+    );
+
+});
+
+document.getElementById(
+    "totalReciclado"
+).innerText =
+    totalKg + " kg";
+
+document.getElementById(
+    "co2Evitado"
+).innerText =
+    (totalKg * 0.9).toFixed(1) +
+    " kg";
+
+document.getElementById(
+    "turmaDestaque"
+).innerText =
+    turma;
+
+</script>
+
+</body>
+
+</html>

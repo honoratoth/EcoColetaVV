@@ -1,0 +1,26 @@
+[
+  {
+    "nome": "Ecoponto Cocal",
+    "bairro": "Cocal",
+    "lat": -20.354,
+    "lon": -40.321
+  },
+  {
+    "nome": "Ecoponto Praia da Costa",
+    "bairro": "Praia da Costa",
+    "lat": -20.3417,
+    "lon": -40.2865
+  },
+  {
+    "nome": "Coletando EDP Ecoponto",
+    "bairro": "Centro de Vila Velha",
+    "lat": -20.3299,
+    "lon": -40.2922
+  },
+  {
+    "nome": "Ponto de Coleta de Eletrônicos",
+    "bairro": "Itapoã",
+    "lat": -20.3514,
+    "lon": -40.2935
+  }
+]
